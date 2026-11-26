@@ -1,0 +1,6 @@
+Vazhi logo — generated using the built-in image generation tool.
+
+Final prompt:
+Use case: logo-brand. Create one polished modern logo image for Vazhi, a Sri Lankan passenger and driver bus journey mobile app. A clean horizontal logo lockup: distinctive compact emerald-green symbol at the left, exact wordmark "Vazhi" at the right. Symbol combines a softly rounded V-shaped road with a subtle center lane and a small simplified bus front integrated elegantly into the route; highly legible simple silhouette, balanced geometry, flat vector-like graphic design, no excessive details. Exact text: "Vazhi" (V-a-z-h-i), large custom contemporary rounded sans-serif, confident and friendly. Palette deep emerald #176b55 with a restrained fresh sage #9abb7c accent; wordmark emerald. Transparent background, genuine alpha, no surrounding card or background shape outside the mark, no mockup, no 3D, no photographic scene, no shadows, no gradients, no watermark, no extra text or slogan. Generous clear margin, professional app branding, crisp edges. One single logo only.
+
+Transparent output requested. Original PNG preserved. The app displays a white silhouette with a CSS filter in dark mode for contrast.

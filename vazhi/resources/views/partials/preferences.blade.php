@@ -1,0 +1,11 @@
+<div class="language-picker" id="language-picker">
+<button type="button" class="language-trigger" id="language-trigger" aria-haspopup="menu" aria-expanded="false" aria-controls="language-menu" aria-label="Change language: English">
+<span class="language-globe"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a19 19 0 0 1 0 18 19 19 0 0 1 0-18Z"/></svg></span>
+<span class="language-current">English</span><span class="language-code" aria-hidden="true">EN</span><svg class="language-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+</button>
+<div class="language-menu" id="language-menu" role="menu" aria-label="Language / மொழி / භාෂාව" hidden>
+<div class="language-menu-heading" role="presentation">Choose language</div>
+<button type="button" class="language-choice" role="menuitemradio" aria-checked="true" data-language="en" tabindex="-1"><span class="language-symbol" aria-hidden="true">EN</span><span class="language-choice-copy"><strong lang="en">English</strong><small>English</small></span><svg class="language-check" aria-hidden="true"><use href="#i-check"/></svg></button>
+<button type="button" class="language-choice" role="menuitemradio" aria-checked="false" data-language="ta" tabindex="-1"><span class="language-symbol" aria-hidden="true">த</span><span class="language-choice-copy"><strong lang="ta">தமிழ்</strong><small>Tamil</small></span><svg class="language-check" aria-hidden="true"><use href="#i-check"/></svg></button>
+<button type="button" class="language-choice" role="menuitemradio" aria-checked="false" data-language="si" tabindex="-1"><span class="language-symbol" aria-hidden="true">සි</span><span class="language-choice-copy"><strong lang="si">සිංහල</strong><small>Sinhala</small></span><svg class="language-check" aria-hidden="true"><use href="#i-check"/></svg></button>
+</div></div><button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode"><svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 13A8.5 8.5 0 0 1 11 3.5 8.5 8.5 0 1 0 20.5 13Z"/></svg><svg class="theme-sun" aria-hidden="true"><use href="#i-sun"/></svg><span class="theme-label">Dark mode</span></button>
